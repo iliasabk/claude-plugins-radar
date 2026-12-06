@@ -108,6 +108,12 @@ categories:
         install: "plugin: nextlevelbuilder/ui-ux-pro-max-skill"
         tags: [design, uiux]
 
+      - name: "Poptin - Email Marketing & Pop Ups"
+        repo: "Poptin-LTD/Poptin-MCP"
+        description: "Draft email campaigns, build segments, and compare signup popup and form performance."
+        install: "claude --plugin-dir ./plugins/claude (after cloning, from repo root)"
+        tags: [mcp, marketing, email]
+
   - id: memory
     title: "Memory & Context"
     subtitle: "Give Claude Code memory across sessions and keep context windows lean."
