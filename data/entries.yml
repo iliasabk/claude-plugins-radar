@@ -202,6 +202,11 @@ categories:
         description: "AI video skill for Claude Code and Codex: cinematic product videos with Remotion."
         install: "Vincentwei1021/video-shotcraft"
         tags: [video]
+      - name: "Giky Visual Planner"
+        repo: "shisan12323/giky-api-claude-code"
+        description: "Claude Code skills for media briefs, cost estimates and approval before paid generation."
+        install: "plugin: shisan12323/giky-api-claude-code"
+        tags: [media, image, video]
       - name: "Generative-Media-Skills"
         repo: "SamurAIGPT/Generative-Media-Skills"
         description: "Multi-modal generative media skills for Claude Code, Cursor and Gemini CLI."
