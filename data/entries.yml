@@ -107,6 +107,11 @@ categories:
         description: "Design-intelligence plugin that layers opinionated UI/UX guidance on top of Claude's output."
         install: "plugin: nextlevelbuilder/ui-ux-pro-max-skill"
         tags: [design, uiux]
+      - name: "free-search"
+        repo: "terry2010/claude-free-search"
+        description: "Keyless multi-engine web search, page fetch and engine probes — 25 engines, no API key."
+        install: "plugin: terry2010/claude-free-search"
+        tags: [search, mcp, web]
 
   - id: memory
     title: "Memory & Context"
