@@ -112,6 +112,11 @@ categories:
     title: "Memory & Context"
     subtitle: "Give Claude Code memory across sessions and keep context windows lean."
     entries:
+      - name: "Pitstop"
+        repo: "jackpas23/pitstop"
+        description: "Claude Code plugin for fast file-backed /compact handoffs and optional automatic context clears."
+        install: "plugin: jackpas23/pitstop"
+        tags: [context, hooks, plugin]
       - name: "claude-mem"
         repo: "thedotmack/claude-mem"
         description: "Persistent context across sessions for every agent: captures everything your agent learns."
